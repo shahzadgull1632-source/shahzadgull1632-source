@@ -1,16 +1,42 @@
-## Hi there 👋
 
-<!--
-**shahzadgull1632-source/shahzadgull1632-source** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Muhammad Shahzad 👋
 
-Here are some ideas to get you started:
+### Software Engineering Student | Aspiring Full-Stack Developer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Welcome to my GitHub profile!
+
+## 👨‍💻 About Me
+
+- 🎓 Software Engineering Student
+- 🐍 Learning Python and Java
+- 🌐 Learning Full-Stack Web Development
+- 🗄️ Working with MySQL
+- 🤖 Interested in AI and Automation
+- 🚀 Building practical software projects
+
+## 🛠️ Technical Skills
+
+- **Languages:** Python, Java, HTML, CSS, JavaScript
+- **Database:** MySQL
+- **GUI Development:** PyQt5
+- **Tools:** VS Code, Git, GitHub
+
+## 📚 Currently Learning
+
+- Frontend and Backend Development
+- Flask and React
+- Database Management
+- AI Integration
+- Software Engineering Concepts
+
+## 🚀 Projects
+
+- POS Code Modules — In Progress
+- Personal Developer Portfolio — In Progress
+- Python Applications — Learning Projects
+
+## 🎯 My Goal
+
+To become a skilled software developer by learning,
+building real-world applications, and continuously improving.
+
